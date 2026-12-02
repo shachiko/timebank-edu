@@ -862,27 +862,27 @@ pre, code {
 }
 
 /* ==============================================================================
-   11. FOOTER (Navy #1B2A6B, Chữ trắng)
+   11. FOOTER GỌN - THÔNG TIN ĐỀ TÀI DỰ THI KHKT
    ============================================================================== */
 footer {
-  background-color: #1B2A6B !important;
-  color: rgba(255, 255, 255, 0.8) !important;
-  padding: 4rem 0 2rem 0;
-  border-top: 4px solid #F26522 !important;
+  background-color: #F8FAFC !important;
+  color: #334155 !important;
+  padding: 1.5rem 0;
+  border-top: 2px solid #E2E8F0 !important;
 }
 
 footer h5, footer h6 {
-  color: #FFFFFF !important;
+  color: #1B2A6B !important;
 }
 
 footer a {
-  color: rgba(255, 255, 255, 0.88);
+  color: #1B2A6B;
   text-decoration: none;
   transition: all 0.2s ease;
 }
 
 footer a:hover {
-  color: #F5B301 !important;
+  color: #F26522 !important;
   text-decoration: underline;
 }
 
